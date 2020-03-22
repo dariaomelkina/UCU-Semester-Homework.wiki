@@ -1,1 +1,1 @@
-Welcome to the UCU-Semester-Homework wiki!
+Welcome to the UCU Semester Homework wiki
